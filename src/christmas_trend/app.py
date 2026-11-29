@@ -14,7 +14,10 @@ from christmas_trend.config import (
 def run() -> None:
     pygame.init()
 
-    screen = pygame.display.set_mode((WIDTH, HEIGHT))
+    screen = pygame.display.set_mode(
+        (WIDTH, HEIGHT),
+        pygame.RESIZABLE,
+    )
     pygame.display.set_caption(TITLE)
 
     clock = pygame.time.Clock()
