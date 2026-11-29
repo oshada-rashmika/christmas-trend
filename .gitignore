@@ -1,0 +1,28 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Development tools
+.pytest_cache/
+.ruff_cache/
+.coverage
+
+# Environment variables
+.env
+
+# Generated output
+output/
+*.mp4
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
